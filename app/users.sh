@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "users v1"
+echo "users v2"
